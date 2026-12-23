@@ -44,50 +44,45 @@ export default function About() {
 
           <div className="md:w-3/5">
             <p className="text-[#c9d1d9] text-sm leading-relaxed mb-4 border-l-2 border-[#58a6ff]/50 pl-4">
-              I&apos;m currently pursuing graduate computer science studies at the University of
-              Illinois Urbana-Champaign with a 4.0 GPA. I completed Artificial Intelligence with
-              an A+ and am currently studying Applied Machine Learning.
+              Right now I&apos;m back in school, working through a master&apos;s in computer science
+              at the University of Illinois Urbana-Champaign on the machine learning track. I&apos;ve
+              kept a 4.0 so far, and I finish in spring 2027.
             </p>
 
             <p className="text-[#8b949e] text-sm leading-relaxed mb-4">
-              I&apos;m a multidisciplinary engineer with roots in Chemical Engineering and a career
-              that&apos;s run through automotive, chemical, and aerospace manufacturing. That
-              operational background isn&apos;t incidental. It shapes how I build data systems. I
-              understand the processes the data describes, not just the pipelines that move it. I
-              know what it means when a sensor goes offline, or a batch job fails, because I&apos;ve
-              been in the plant when it happens. This perspective drives me to build data platforms
-              that aren&apos;t just technically robust, but operationally resilient and aligned with
-              the realities of manufacturing environments.
+              I started out as a chemical engineer and spent most of my career in plants: automotive,
+              chemical, and aerospace. I&apos;ve been on the floor when a sensor drops out or a batch
+              goes sideways, and I know how much rides on the data being right in that moment. That
+              never left me. When I build a data system today, I&apos;m picturing the person who has
+              to trust it at the worst possible time.
             </p>
 
             <p className="text-[#8b949e] text-sm leading-relaxed mb-4">
-              Over the past six years I&apos;ve moved deeper into platform and data engineering,
-              designing and operating Kubernetes-native infrastructure for data-intensive workloads.
-              My stack spans GitOps with ArgoCD, secrets management with Vault, SSO with Keycloak,
-              and a full ML/data platform: Spark, Airflow, MLflow, Trino, JupyterHub, Metabase,
-              deployed on self-hosted Kubernetes and secured end-to-end. I care about the layer that
-              lets teams move fast without breaking things: reproducible deployments, automated
-              security scanning, experiment tracking, and self-service tooling that doesn&apos;t
-              require a platform ticket to use.
+              About six years ago I started pulling toward software, and it turned into the work I
+              enjoy most. I build and run Kubernetes platforms for data teams. My own runs Spark,
+              Airflow, MLflow, Trino, JupyterHub, and Metabase on self-hosted hardware, held together
+              with ArgoCD, Vault, and Keycloak. The part I like is the plumbing nobody notices: the
+              stuff that lets people get their work done without filing a ticket and waiting on
+              someone like me.
             </p>
 
             <p className="text-[#8b949e] text-sm leading-relaxed mb-7">
-              Most of my recent work sits at the intersection of manufacturing operations and modern
-              data engineering: the space where OT historians, process data, and ML pipelines
-              finally start talking to each other. I run Morning Star Engineering, a consultancy
-              focused on that problem, and I&apos;m always open to interesting work in the same vein.
+              These days I mostly work where the plant meets the data platform, getting historians,
+              process data, and ML pipelines to finally talk to each other. That&apos;s what my
+              consultancy, Morning Star Engineering, does. If you&apos;re working on something like
+              that, I&apos;d like to hear about it.
             </p>
 
-            <h5 className="text-[#e6edf3] text-base font-semibold mb-3">My Take On AI</h5>
+            <h5 className="text-[#e6edf3] text-base font-semibold mb-3">How I Use AI</h5>
             <p className="text-[#8b949e] text-sm leading-relaxed">
-              AI makes me faster. It doesn&apos;t make me smarter. That part is still on me. The
-              real work in data/software engineering has never been writing code. It&apos;s
-              understanding what the data represents, why a process behaves the way it does, and
-              what the system actually needs. That requires domain knowledge and engineering judgment
-              built over years, not tokens. I use AI as a tool, the same way I&apos;d use any
-              other. The thinking, the architecture decisions, the trade-offs: those are still mine.
-              And in manufacturing and other domains, where bad assumptions don&apos;t just create
-              bugs but can affect safety, quality, and yield, that distinction matters.
+              I use AI every day. It writes boilerplate, drafts tests, and gets me unstuck faster than
+              a search engine ever did. What it can&apos;t do is stand on a plant floor. It
+              doesn&apos;t know that a temperature reading is off because someone moved the
+              thermocouple last week, or that a clean-looking dataset is hiding a shift change.
+              Knowing those things is most of the job, and I learned them by being wrong in person,
+              over years. So I let AI speed up the typing, and I keep the judgment. In manufacturing a
+              bad assumption can turn into a scrapped batch or a safety problem, and I want that call
+              to be mine.
             </p>
           </div>
         </div>
