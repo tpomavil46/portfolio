@@ -33,7 +33,7 @@ const CERTS = [
       { name: 'CS 440 Artificial Intelligence', result: 'A+' },
       { name: 'CS 441 Applied Machine Learning', result: 'A+' },
       { name: 'CS 411 Database Systems', result: 'Spring `27' },
-      { name: 'TBD', result: 'Summer `27' },
+      { name: 'CS 513 Theory & Practice of Data Cleaning', result: 'Summer `27' },
       { name: 'CS 425 Distributed Systems', result: 'Fall `27' },
       { name: 'CS 498 Cloud Computing Apps', result: 'Spring `28' },
       { name: 'CS 598 Cloud Capstone', result: 'Summer `28' },
