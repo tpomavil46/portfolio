@@ -23,7 +23,7 @@ const CERTS = [
   },
   {
     icon: <FaTerminal />,
-    title: 'MCS, Computer Science -- Artificial Intelligence Track',
+    title: 'MCS, Computer Science -- Artificial Intelligence & Distributed Systems Tracks',
     institution: 'University of Illinois Urbana-Champaign',
     date: 'Expected: 2028',
     statusLabel: 'GPA 4.0 / 4.0',

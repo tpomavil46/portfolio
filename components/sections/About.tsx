@@ -45,8 +45,9 @@ export default function About() {
           <div className="md:w-3/5">
             <p className="text-[#c9d1d9] text-sm leading-relaxed mb-4 border-l-2 border-[#58a6ff]/50 pl-4">
               Right now I&apos;m back in school, working through a master&apos;s in computer science
-              at the University of Illinois Urbana-Champaign on the machine learning track. I&apos;ve
-              kept a 4.0 so far, and I finish in spring 2027.
+              at the University of Illinois Urbana-Champaign. I&apos;m on the artificial intelligence
+              track and will add distributed systems soon. I&apos;ve kept a 4.0 so far, and I finish
+              in 2028.
             </p>
 
             <p className="text-[#8b949e] text-sm leading-relaxed mb-4">

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { FaFilePdf } from 'react-icons/fa'
+import { FaFilePdf, FaChevronDown } from 'react-icons/fa'
 
 interface CertCardProps {
   icon: ReactNode
@@ -52,11 +52,14 @@ export function CertCard({
         </p>
       )}
       {coursework && coursework.length > 0 && (
-        <div className="mt-4 pt-4 border-t border-[#30363d] text-left">
-          <p className="text-[#8b949e] text-[11px] font-semibold uppercase tracking-wide mb-2">
-            Selected Coursework
-          </p>
-          <ul className="space-y-2">
+        <details className="group mt-4 pt-4 border-t border-[#30363d] text-left">
+          <summary className="flex items-center justify-between cursor-pointer list-none [&::-webkit-details-marker]:hidden text-[#8b949e] hover:text-[#58a6ff] transition-colors">
+            <span className="text-[11px] font-semibold uppercase tracking-wide">
+              Selected Coursework ({coursework.length})
+            </span>
+            <FaChevronDown className="text-[10px] transition-transform group-open:rotate-180" />
+          </summary>
+          <ul className="space-y-2 mt-2">
             {coursework.map((course) => (
               <li key={course.name} className="flex items-start justify-between gap-3 text-xs">
                 <span className="text-[#8b949e]">{course.name}</span>
@@ -66,7 +69,7 @@ export function CertCard({
               </li>
             ))}
           </ul>
-        </div>
+        </details>
       )}
       {pdfHref && pdfLabel && (
         <a
